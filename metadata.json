@@ -1,0 +1,5 @@
+{
+  "name": "ScholarFlow AI",
+  "description": "A course-centric Q&A community where AI provides first-pass answers using RAG, students and instructors refine answers, and knowledge evolves.",
+  "requestFramePermissions": []
+}
